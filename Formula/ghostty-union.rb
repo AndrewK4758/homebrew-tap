@@ -1,14 +1,14 @@
 class GhosttyUnion < Formula
   desc "Native Qt6 terminal emulator powered by libghostty-vt with telemetry bar"
   homepage "https://github.com/AndrewK4758/ghostty-union"
-  url "https://github.com/AndrewK4758/ghostty-union/archive/refs/tags/v1.7.3.tar.gz"
-  sha256 "7d3d81438110e81d38f7db4787ec1599893604b7d3fbc7a242587761874196bd"
-  version "1.7.3"
+  url "https://github.com/AndrewK4758/ghostty-union/archive/refs/tags/v1.8.1.tar.gz"
+  sha256 "61d2c52b468808a9a05823de4dab91a371232ce0be41f1ae4078e7136f0fac18"
+  version "1.8.1"
   license "MIT"
 
   bottle do
-    root_url "https://github.com/AndrewK4758/ghostty-union/releases/download/v1.7.3"
-    sha256 cellar: :any, arm64_sequoia: "f919172c484ca36307c2430897a8974aff4dcb8dbac34f168d5590ec707e268f"
+    root_url "https://github.com/AndrewK4758/ghostty-union/releases/download/v1.8.1"
+    sha256 cellar: :any, arm64_sequoia: "4bcbce7c98889da882d0b39c672c9a18914056663f29e257b590189a3e847358"
   end
 
   depends_on "cmake" => :build
